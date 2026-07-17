@@ -1,0 +1,7 @@
+com/novabank/onboarding/OnboardingRequest.class
+com/novabank/onboarding/CustomerOnboardingApplication.class
+com/novabank/onboarding/Customer.class
+com/novabank/onboarding/CustomerOnboardingService.class
+com/novabank/onboarding/CustomerRepository.class
+com/novabank/onboarding/AppLogger.class
+com/novabank/onboarding/KycClient.class
